@@ -1,4 +1,4 @@
-# logic-gates.github.io
+# logic-gates
 
 Hello! I have made an explorable for hack club (more info can be seen on https://explorables.hackclub.com/about)
 The explorable explains how logic gates work, and how they get combined to create a computer which can do complex tasks.
