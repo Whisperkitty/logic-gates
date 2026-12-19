@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Logic Gates</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class ="middle">
+	<h1>How do computers work?</h1>
+	
+	<p> 
+		Computers are all around you. From the calculator you use for school to industrial machines. All these devices rely on tiny electronic components to work together. <br>
+		But how do they actually work? How can a calculation add and subtract numbers, store information and compare different values?<br> <br>
+		
+		Well, it all starts with logic gates! <br> <br>
+		
+		In this explorable I will show what logic gates are, how they work, and how combining them allows computers to do complex calculations. <br>
+		I will take the calculator, a computer who's only task is to do calculations. But first. Logic gates!
+	</p>
+	
+	
+	<h2> Buffer </h2> <!-- Buffer -->
+	
+	<div class="demo">
+		<button class="button" id="B1"></button> <br>
+		<div class="lamp" id="L1"></div>
+	</div> 
+	<br>
+	
+	<p> This circuit is called a <b>buffer</b>. It's ouput is exactly the same as it's input. For example: If the input is 1, the output is also 1. The buffer often does not get recognized as a logic gate, but since it's still important in technology today, I included it.
+	<table> <tr> <th> Input </th> <th> Output </th> </tr> <tr> <td> 1 </td> <td> 1 </td> </tr> <tr> <td> 0 </td> <td> 0 </td> </tr> </table>
+	</p>
+	<br> <br>
+	
+	<h2> NOT-gate </h2>  <!-- NOT-gate -->
+	
+	<div class="demo">
+		<button class="button" id="NotB"></button> <br>
+		<div class="lamp" id="NotL"></div>
+	</div> 
+	<br>
+	
+	<p> The <b>NOT-gate</b> is one of the simplest logic gate that exists. It only takes 1 input and ouputs the exact oposite. For example, if the input is 1, the output is 0. If the input is 0, the output is 1. Another word for the NOT-gate is an <b>inverter</b>
+	<table> <tr> <th> Input </th> <th> Output </th> </tr> <tr> <td> 1 </td> <td> 0 </td> </tr> <tr> <td> 0 </td> <td> 1 </td> </tr> </table>
+	</p>
+	
+	<h2> AND-gate </h2> <!-- AND -->
+	
+	<div class="demo"> 
+		<div class="inputs">
+			<button class="button" id="AndB1"></button>
+			<button class="button" id="AndB2"></button>
+		</div>
+		<div class="lamp" id="AndL"></div>
+	</div>
+	<br>
+	
+	<p> The <b>AND-gate</b> has 2 inputs and it gives out a 1 (HIGH/true) if all the inputs are 1. Otherwise, it gives out a 0.
+	<table> <tr> <th> Input 1 </th> <th> Input 2 </th> <th> Output </th> </tr> <tr> <td> 0 </td> <td> 0 </td> <td> 0 </td> </tr> <tr> <td> 1 </td> <td> 0 </td> <td> 0 </td> </tr> <tr> <td> 0 </td> <td> 1 </td> <td> 0 </td> </tr> <tr> <td> 1 </td> <td> 1 </td> <td> 1 </td> </tr> </table>
+	</p>
+	
+	<h2> OR-gate </h2> <!-- OR -->
+	
+	<div class="demo"> 
+		<div class="inputs">
+			<button class="button" id="OrB1"></button>
+			<button class="button" id="OrB2"></button>
+		</div>
+		<div class="lamp" id="OrL"></div>
+	</div>
+	<br>
+	
+	<p> The <b>OR-gate</b> takes two (or more) inputs. It only outputs a 1 if any of the inputs are 1. This means the only way it stays off is by having all inputs on 0.
+	<table> <tr> <th> Input 1 </th> <th> Input 2 </th> <th> Output </th> </tr> <tr> <td> 0 </td> <td> 0 </td> <td> 0 </td> </tr> <tr> <td> 1 </td> <td> 0 </td> <td> 1 </td> </tr> <tr> <td> 0 </td> <td> 1 </td> <td> 1 </td> </tr> <tr> <td> 1 </td> <td> 1 </td> <td> 1 </td> </tr> </table>
+	</p>
+	
+	<h2> XOR-gate </h2> <!-- XOR -->
+	
+	<div class="demo"> 
+		<div class="inputs">
+			<button class="button" id="XorB1"></button>
+			<button class="button" id="XorB2"></button>
+		</div>
+		<div class="lamp" id="XorL"></div>
+	</div>
+	<br>
+	
+	<p> The <b>XOR-GATE</b> (or Exclusive OR) outputs 1 if only one of its two outputs is 1. If both outputs are the same (e.g. 1 and 1), the gate outputs a 0. <br>
+	<table> <tr> <th> Input 1 </th> <th> Input 2 </th> <th> Output </th> </tr> <tr> <td> 0 </td> <td> 0 </td> <td> 0 </td> </tr> <tr> <td> 1 </td> <td> 0 </td> <td> 1 </td> </tr> <tr> <td> 0 </td> <td> 1 </td> <td> 1 </td> </tr> <tr> <td> 1 </td> <td> 1 </td> <td> 0 </td> </tr> </table>
+	</p>
+	
+	<h2> NAND-gate </h2> <!-- NAND -->
+	
+	<div class="demo"> 
+		<div class="inputs">
+			<button class="button" id="NandB1"></button>
+			<button class="button" id="NandB2"></button>
+		</div>
+		<div class="lamp" id="NandL"></div>
+	</div>
+	<br>
+	
+	<p> The <b>NAND-gate</b> (or NOT AND) works in the opposite way of the AND-gate. It works the same as an AND-gate, except there's a NOT added. This means that the only way to get the output to 0, is to have all outputs on 1. <br>
+	<table> <tr> <th> Input 1 </th> <th> Input 2 </th> <th> Output </th> </tr> <tr> <td> 0 </td> <td> 0 </td> <td> 1 </td> </tr> <tr> <td> 1 </td> <td> 0 </td> <td> 1 </td> </tr> <tr> <td> 0 </td> <td> 1 </td> <td> 1 </td> </tr> <tr> <td> 1 </td> <td> 1 </td> <td> 0 </td> </tr> </table>
+	</p>
+
+	<h2> NOR-gate </h2> <!-- NOR -->
+	
+	<div class="demo"> 
+		<div class="inputs">
+			<button class="button" id="NorB1"></button>
+			<button class="button" id="NorB2"></button>
+		</div>
+		<div class="lamp" id="NorL"></div>
+	</div>
+	<br>
+	
+	<p> The <b>NOR-gate</b> (or NOT OR) operates in the opposite way of the OR gate. This means that the only way to get the output on 1 is to have all inputs on 0.
+	<table> <tr> <th> Input 1 </th> <th> Input 2 </th> <th> Output </th> </tr> <tr> <td> 0 </td> <td> 0 </td> <td> 1 </td> </tr> <tr> <td> 1 </td> <td> 0 </td> <td> 0 </td> </tr> <tr> <td> 0 </td> <td> 1 </td> <td> 0 </td> </tr> <tr> <td> 1 </td> <td> 1 </td> <td> 0 </td> </tr> </table>
+	</p>
+	
+	<h2> XNOR-gate </h2> <!-- XNOR -->
+	
+	<div class="demo"> 
+		<div class="inputs">
+			<button class="button" id="XnorB1"></button>
+			<button class="button" id="XnorB2"></button>
+		</div>
+		<div class="lamp" id="XnorL"></div>
+	</div>
+	<br>
+	
+	<p> The <b>XNOR-GATE</b> (or Exclusive NOT OR) outputs 1 if both inputs are the same. This means they can both be 0 or 1, but not 1 and 0. <br>
+	<table> <tr> <th> Input 1 </th> <th> Input 2 </th> <th> Output </th> </tr> <tr> <td> 0 </td> <td> 0 </td> <td> 1 </td> </tr> <tr> <td> 1 </td> <td> 0 </td> <td> 0 </td> </tr> <tr> <td> 0 </td> <td> 1 </td> <td> 0 </td> </tr> <tr> <td> 1 </td> <td> 1 </td> <td> 1 </td> </tr> </table>
+	</p> <br> <br> <br> <br>
+	
+	<p> Let's get back to the calculator I mentioned at the start now we know how each logic gate works. Let's start simple: adding two digits together. A way to do this is by making the:</p>
+	
+	
+	<h2>Half Adder</h2> <!-- Half Adder -->
+
+	<div class="demo half-adder">
+		<div class="inputs">
+			<button class="button" id="HalfB1"></button>
+			<button class="button" id="HalfB2"></button>
+		</div>
+
+		<div class="outputs">
+			<div>
+				<p><b>Sum (XOR)</b></p>
+				<div class="lamp" id="HalfSum"></div>
+			</div>
+			<div>
+				<p><b>Carry (AND)</b></p>
+				<div class="lamp" id="HalfCarry"></div>
+			</div>
+		</div>
+
+	</div>
+
+	<p>
+		The <b>half adder</b> is a circuit that adds two binary digits together. It uses an XOR-gate (first lamp) and an AND-gate (second lamp) to calculate the sum. <br>
+		The second lamp we call the <b>carry</b>. A carry is a digit (or bit) that gets carried over to the next column when the sum is too large for a single digit. <br>
+		Since 1 + 1 equals 10 in binary, the carry lamp turns on to show the extra 1. If you do not know how the binary language works, you can go to <a target="_blank" rel="noopener noreferrer" href="https://www.totalphase.com/blog/what-is-binary-code-and-how-does-it-work/">this website</a> to read more about it. <br>
+		Although its not necessary, it wil help you understand the things I will talk about a bit later in this explorable.
+	</p>
+
+	<table>
+		<tr> <th>Input A</th> <th>Input B</th> <th>Sum</th> <th>Carry</th> </tr>
+		<tr><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+		<tr><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+		<tr><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+		<tr><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+	</table>
+
+
+	<h2>This half-adder looks great! But, there's a problem.</h2>
+	
+	<p>
+	Our half-adder works perfectly when we want to add 2 binary digits together. But what if we wanted to add bigger numbers? For example, 11 + 01? <br> 
+	Adding 1 and 1 works; it creates 10. But if we want bigger number, we need to add 3 bits at once. The two digits that add up (to get 10), Together with the carry (to get 11).
+	Our half-adder only has 2 inputs while we need 3. That's why we're going one step higher: to the
+	</p>
+
+
+	<h2>Full-Adder</h2>
+
+	<div class="demo">
+		<div class="inputs">
+			<button class="button" id="FullA"></button>
+			<button class="button" id="FullB"></button>
+			<button class="button" id="FullCin"></button>
+		</div>
+
+		<div class="outputs">
+			<div>
+				<p>Sum</p>
+				<div class="lamp" id="FullSum"></div>
+			</div>
+
+			<div>
+				<p>Carry-out</p>
+				<div class="lamp" id="FullCarry"></div>
+			</div>
+		</div>
+	</div>
+
+	<p>
+		A <b>full-adder</b> adds three binary inputs together:
+		Input 1, input 2 and the Carry-in. Those 3 inputs will make a sum and a carry-out.
+		The half-adder can only have 2 inputs, making the maximum binary value 10. A full-adder can reach binary 11!
+	</p>
+
+	<table>
+		<tr> <th>A</th> <th>B</th> <th>Carry in</th> <th>Sum</th> <th>Carry out</th> </tr>
+		<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+		<tr><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+		<tr><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+		<tr><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+		<tr><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
+		<tr><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+		<tr><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+		<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
+	</table>
+
+	<h2> Ripple-Carry Adder </h2>
+	
+	<img class="ripple" src="img/ripple_carry_adder.webp">
+	<p style="color: grey">Note: the code for the 4 digit Ripple-carry adder is too big and complex for me to make </p>
+	
+	<p>
+		A <b>Ripple-Carry Adder</b> is a circuit that combines all the full-adders so it can create even bigger binary numbers.
+		Each full-adder takes care of 1 digit of the binary number. When a column produces a carry it gets passed over to the next. If that value was already 1 it passes to the next full-adder.
+		The Ripple-carry adder allows us to create 4 digit binary numbers. That allows the maximum binary number to be 1111. The grand total of digits it can make is... <br> <br>
+		
+		16!-... ... ...<br> <br>
+	</p>
+
+	<h2> And finally... </h2>
+	<p> 
+	15 digits does not seem like a lot, I agree. That's why there are millions of these logic gates in our calculator, just so you can perform the simplest calculations. <br>
+	By connecting full-adders together to create a ripple-carry adder, and then connecting these circuits, computers can add even bigger binary numbers. <br>
+	All these additions, multiplications and substractions makes a computer be able to run games, databases,3d-modeling softwares, and more. <br> <br>
+	
+	But the best of all, they allow you to read (and finish) this explorable. Thank you for reading it!!
+	</p>
+
+	<h2> Credits </h2>
+	<p>Creator: Tomas</p> 
+	<p> Images: Minecraft (by Mojang) </p> <br> <br>
+	
+</div>
+
+
+	<script>
+		function setupTwoLevers(id1, id2, lampId, rule) {
+			const lever1 = document.querySelector("#" + id1);
+			const lever2 = document.querySelector("#" + id2);
+			const lamp = document.querySelector("#" + lampId);
+			let a = false;
+			let b = false;
+
+			function update() {
+				lever1.classList.toggle("on", a);
+				lever2.classList.toggle("on", b);
+				lamp.classList.toggle("on", rule(a, b));
+			}
+
+			lever1.addEventListener("click", function () {
+				a = !a;
+				update();
+			});
+
+			lever2.addEventListener("click", function () {
+				b = !b;
+				update();
+			});
+
+			update();
+		}
+		
+		function setupOneLever(id, lampId, rule) {
+			const lever = document.querySelector("#" + id);
+			const lamp = document.querySelector("#" + lampId);
+			let a = false;
+
+			function update() {
+				lever.classList.toggle("on", a);
+				lamp.classList.toggle("on", rule(a));
+			}
+
+			lever.addEventListener("click", function () {
+				a = !a;
+				update();
+			});
+
+			update();
+		}
+		
+		function setupHalfAdder() {
+			const buttonA = document.querySelector("#HalfB1");
+			const buttonB = document.querySelector("#HalfB2");
+
+			const sum = document.querySelector("#HalfSum");
+			const carry = document.querySelector("#HalfCarry");
+
+			let a = false;
+			let b = false;
+
+			function update() {
+				buttonA.classList.toggle("on", a);
+				buttonB.classList.toggle("on", b);
+
+				sum.classList.toggle("on", a !== b);
+
+				carry.classList.toggle("on", a && b);
+			}
+
+			buttonA.addEventListener("click", function() {
+				a = !a;
+				update();
+			});
+
+			buttonB.addEventListener("click", function() {
+				b = !b;
+				update();
+			});
+
+			update();
+		}
+		
+		function setupFullAdder() {
+			const buttonA = document.querySelector("#FullA");
+			const buttonB = document.querySelector("#FullB");
+			const buttonCin = document.querySelector("#FullCin");
+
+			const sum = document.querySelector("#FullSum");
+			const carry = document.querySelector("#FullCarry");
+
+			let a = false;
+			let b = false;
+			let cin = false;
+
+			function update() {
+				buttonA.classList.toggle("on", a);
+				buttonB.classList.toggle("on", b);
+				buttonCin.classList.toggle("on", cin);
+
+				const result = (Number(a) + Number(b) + Number(cin));
+				sum.classList.toggle("on", result % 2 === 1);
+				carry.classList.toggle("on", result >= 2);
+			}
+
+			buttonA.addEventListener("click", function() {
+				a = !a;
+				update();
+			});
+
+			buttonB.addEventListener("click", function() {
+				b = !b;
+				update();
+			});
+
+			buttonCin.addEventListener("click", function() {
+				cin = !cin;
+				update();
+			});
+
+			update();
+		}
+
+		setupOneLever("B1", "L1", function (a) { return a; }); // Buffer
+		setupOneLever("NotB", "NotL", function (a) { return !a; }); // NOT
+		setupTwoLevers("AndB1", "AndB2", "AndL", function (a, b) { return a && b; }); // AND
+		setupTwoLevers("OrB1", "OrB2", "OrL", function (a, b) { return a || b; }); // OR
+		setupTwoLevers("XorB1", "XorB2", "XorL", function (a, b) { return a !== b; }); // XOR
+		setupTwoLevers("NandB1", "NandB2", "NandL", function (a, b) { return !(a && b); }); // NAND
+		setupTwoLevers("NorB1", "NorB2", "NorL", function (a, b) { return !(a || b); }); // NOR
+		setupTwoLevers("XnorB1", "XnorB2", "XnorL", function (a, b) { return a === b; }); // XNOR
+		setupHalfAdder();
+		setupFullAdder();
+		
+	</script>
+
+</body>
+</html>
+
+

@@ -1,0 +1,114 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	background: #FFFFFF;
+	color: #000000;
+	font-family: system-ui, sans-serif;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	
+	background-color: #E46A6D;
+}
+
+.middle {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 24px;
+	
+	height: auto;
+	width: 800px;
+	
+	background-color: white;
+	
+	border: 5px solid black;
+	border-radius: 10px;
+}
+
+.demo {
+	display: flex;
+	align-items: center;
+	flex-direction: row;
+	justify-content: space-between;
+	padding: 24px;
+	
+	height: auto;
+	width: 100%;
+	max-width: 800px;
+
+	
+	background-color: #D3D3D3;
+	border: 2px solid #A9A9A9;
+	border-radius: 20px;
+	
+}
+
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #dddddd;
+}
+
+.inputs {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.outputs {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.outputs > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.button {
+	height: 70px;
+	width: 70px;
+	
+	background-image: url("img/Lever.png");
+	background-size: contain;
+	background-repeat: no-repeat;
+	
+	border: 2px solid #32a1ce;
+}
+.button.on { background-color: lightgreen; background-image: url("img/Lever_On.png"); }
+
+.lamp {
+	height: 70px;
+	width: 70px;
+	
+	background-image: url("img/Lamp.webp");
+	background-size: contain;
+	background-repeat: no-repeat;
+	
+	border: 2px solid #32a1ce;
+}
+
+.lamp.on { background-color: lightgreen; background-image: url("img/Lamp_On.webp"); }
+
+.half-adder {
+    min-height: 180px;
+}
+
+.ripple {
+	max-width: 770px;
+}
